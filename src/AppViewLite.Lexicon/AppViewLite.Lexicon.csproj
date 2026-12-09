@@ -9,16 +9,16 @@
         <Features>$(Features);updated-memory-safety-rules</Features>
         <LangVersion>preview</LangVersion>
     </PropertyGroup>
-    <Import Project="..\..\..\carpanet\src\CarpaNet\build\CarpaNet.targets" />
+    <!--<Import Project="..\..\..\carpanet\src\CarpaNet\build\CarpaNet.targets" />-->
     <ItemGroup>
-        <!--<PackageReference Include="CarpaNet" Version="1.2.0-alpha.3" />
-        <PackageReference Include="CarpaNet.Jetstream" Version="1.2.0-alpha.3" />
-        <PackageReference Include="CarpaNet.AspNetCore" Version="1.2.0-alpha.3" />-->
+        <PackageReference Include="CarpaNet" Version="1.2.0-alpha.7" />
+        <PackageReference Include="CarpaNet.Jetstream" Version="1.2.0-alpha.7" />
+        <PackageReference Include="CarpaNet.AspNetCore" Version="1.2.0-alpha.7" />
         
-        <ProjectReference Include="..\..\..\carpanet\src\CarpaNet.AspNetCore\CarpaNet.AspNetCore.csproj" />
+        <!--<ProjectReference Include="..\..\..\carpanet\src\CarpaNet.AspNetCore\CarpaNet.AspNetCore.csproj" />
         <ProjectReference Include="..\..\..\carpanet\src\CarpaNet.Jetstream\CarpaNet.Jetstream.csproj" />
         <ProjectReference Include="..\..\..\carpanet\src\CarpaNet.SourceGen\CarpaNet.SourceGen.csproj"  OutputItemType="Analyzer" ReferenceOutputAssembly="false" />
-        <ProjectReference Include="..\..\..\carpanet\src\CarpaNet\CarpaNet.csproj" />
+        <ProjectReference Include="..\..\..\carpanet\src\CarpaNet\CarpaNet.csproj" />-->
         
     </ItemGroup>
     <ItemGroup>

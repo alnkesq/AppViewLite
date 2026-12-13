@@ -14,6 +14,7 @@
         <PackageReference Include="CarpaNet" Version="1.2.0-alpha.7" />
         <PackageReference Include="CarpaNet.Jetstream" Version="1.2.0-alpha.7" />
         <PackageReference Include="CarpaNet.AspNetCore" Version="1.2.0-alpha.7" />
+        <PackageReference Include="System.Formats.Cbor" Version="11.0.1" />
         
         <!--<ProjectReference Include="..\..\..\carpanet\src\CarpaNet.AspNetCore\CarpaNet.AspNetCore.csproj" />
         <ProjectReference Include="..\..\..\carpanet\src\CarpaNet.Jetstream\CarpaNet.Jetstream.csproj" />

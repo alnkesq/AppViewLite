@@ -2573,9 +2573,19 @@ namespace AppViewLite
         {
             if (UserDirectlyBlocksUser(blocker, blockee)) return new BlockReason(BlockReasonKind.Blocks, default);
 
+            bool? blockerFollowsBlockee = null;
             foreach (var subscription in GetSubscribedBlockLists(blocker, ctx))
             {
-                if (IsMemberOfList(subscription, blockee)) return new BlockReason(BlockReasonKind.Blocks, subscription);
+                if (IsMemberOfList(subscription, blockee))
+                {
+                    if (subscription.Actor != blocker) // Not sure if follows should override even your own blocklists. "No" seems more reasonable.
+                    {
+                        blockerFollowsBlockee ??= Follows.HasActor(blockee, blocker, out _);
+                        if (blockerFollowsBlockee.Value) return default;
+                    }
+
+                    return new BlockReason(BlockReasonKind.Blocks, subscription);
+                }
             }
             return default;
         }

@@ -112,7 +112,7 @@ namespace AppViewLite.PluggableProtocols.Reddit
                     if (externalLink != null)
                     {
                         postData.ExternalUrl = externalLink.AbsoluteUri;
-                        postData.ExternalThumbCid = media?.FirstOrDefault()?.Cid ?? (x.thumbnail != "default" && !string.IsNullOrEmpty(x.thumbnail) ? RssProtocol.UrlToCid(x.thumbnail) : null);
+                        postData.ExternalThumbCid = media?.FirstOrDefault()?.Cid ?? (x.thumbnail is not ("default" or "self") && !string.IsNullOrEmpty(x.thumbnail) ? RssProtocol.UrlToCid(x.thumbnail) : null);
                         postData.Media = null;
                     }
 

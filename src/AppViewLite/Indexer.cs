@@ -12,7 +12,6 @@ using ComAtproto.Label;
 using ComAtproto.Sync;
 using DuckDbSharp;
 using DuckDbSharp.Types;
-using Google.Protobuf;
 using Microsoft.Extensions.Logging;
 using AppViewLite;
 using System;

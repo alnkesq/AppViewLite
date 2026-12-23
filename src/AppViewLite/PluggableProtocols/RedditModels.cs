@@ -164,7 +164,7 @@ namespace AppViewLite.PluggableProtocols.Reddit
 
     public class RedditApiRedditVideoPreview
     {
-        public int bitrate_kbps { get; set; }
+        public int? bitrate_kbps { get; set; }
         public string fallback_url { get; set; }
         public int height { get; set; }
         public int width { get; set; }

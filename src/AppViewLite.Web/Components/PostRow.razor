@@ -308,7 +308,7 @@
     }
     @if (Post.Data?.ExternalUrl != null)
     {
-        @if (Post.Data.ExternalUrl.StartsWith("https://media.tenor.com/"))
+        @if (Post.Data.ExternalUrl.StartsWith("https://media.tenor.com/") || Post.Data.ExternalUrl.StartsWith("https://static.klipy.com/"))
         {
             <div class="post-external-gif post-indented">
                 <img src="@Post.Data.ExternalUrl" rel="noreferrer" title="@Post.Data.ExternalTitle">

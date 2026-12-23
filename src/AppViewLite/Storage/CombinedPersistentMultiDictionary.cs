@@ -111,7 +111,7 @@ namespace AppViewLite.Storage
             return (dividend / divisor) + 1;
         }
 
-        private static IEnumerable<T> EnumerateThenDispose<T>(IEnumerable<T> enumerable, IDisposable disposable)
+        public static IEnumerable<T> EnumerateThenDispose<T>(IEnumerable<T> enumerable, IDisposable disposable)
         {
             try
             {
